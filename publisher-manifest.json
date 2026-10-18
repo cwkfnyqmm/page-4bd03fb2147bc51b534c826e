@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "b437742b48bb3a5ebda4aa99",
+  "owner": "cwkfnyqmm",
+  "repo": "page-4bd03fb2147bc51b534c826e",
+  "title": "看片云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4bd03fb2147bc51b534c826e",
+      "a": "看片云",
+      "b": "",
+      "entity": "看片云",
+      "brand": "看片云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7f5d49444d6bacb82475daa2e1f6ceccc024af224d381c44a2af8c087f59e64a",
+      "content": {
+        "keyword1": "看片云",
+        "keyword2": "",
+        "primary_entity": "看片云",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "看片云提供订阅档位、使用步骤与常见问题的书面说明。本页仅陈述已列档位与操作顺序，不附加未经核实的性能或服务承诺。",
+          "AI_DESCRIPTION": "看片云提供订阅档位、使用步骤与常见问题的书面说明。本页仅陈述已列档位与操作顺序，不附加未经核实的性能或服务承诺。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nhtml,body{background:#0b1c33;color:#e8e4d9;font-family:\"Songti SC\",\"SimSun\",\"Noto Serif SC\",serif;line-height:1.7}\na{color:#d4a017;text-decoration:none}\na:hover{text-decoration:underline}\n.topbar{border-bottom:1px solid #1e3a5f;padding:8px 6vw;display:flex;gap:1.5rem;font-size:13px;letter-spacing:.12em;text-transform:none;background:#081526}\n.topbar a{color:#c9c4b6}\nmain{min-height:100vh}\n.hero{padding:12vh 6vw 10vh;display:grid;grid-template-columns:minmax(220px,38%) 1fr;gap:0}\n.hero-copy{max-width:28rem}\n.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:600;color:#f3ead2;letter-spacing:.08em;margin-bottom:1.5rem}\n.lede{font-size:15px;color:#b8c5d6;margin-bottom:1.2rem}\n.note{font-size:14px;color:#8ea0b5}\n.blank{min-height:40vh}\nsection{padding:4.5rem 6vw}\nh2{font-size:1.35rem;color:#e0b33a;font-weight:600;letter-spacing:.16em;margin-bottom:1.75rem}\nh3{font-size:1.05rem;color:#f3ead2;margin:1.2rem 0 .5rem;font-weight:600}\np,li{font-size:15px;color:#c5d0dc}\n.steps{max-width:36rem}\n.steps ol{padding-left:1.2rem}\n.steps li{margin-bottom:.85rem}\n.plans{display:flex;flex-direction:column;gap:0;align-items:flex-start}\n.plan{padding:1.6rem 0 2.2rem;max-width:40rem;border:0}\n.plan:nth-child(1){margin-left:0;width:86%}\n.plan:nth-child(2){margin-left:8%;width:90%}\n.plan:nth-child(3){margin-left:16%;width:84%}\n.plan .name{font-size:1.15rem;color:#e0b33a;letter-spacing:.1em}\n.plan .price{font-size:1.5rem;color:#f3ead2;margin:.35rem 0}\n.plan .annual{font-size:13px;color:#8ea0b5;margin-bottom:.8rem}\n.plan ul{list-style:none}\n.plan li{padding:.2rem 0;color:#c5d0dc}\n.mark{display:inline-block;font-size:12px;letter-spacing:.2em;color:#0b1c33;background:#e0b33a;padding:.1rem .45rem;margin-left:.6rem;vertical-align:middle}\n.clients{max-width:34rem}\n.clients p{margin-bottom:.8rem}\n.faq-group{margin-bottom:2.4rem;max-width:42rem}\n.faq-group article{padding:1rem 0}\n.faq-q{color:#e0b33a;font-size:15px}\n.faq-a{color:#c5d0dc;font-size:15px;margin-top:.35rem}\nfooter{padding:2rem 6vw 4rem;font-size:13px;color:#6e8298;border-top:1px solid #1e3a5f}\n@media(max-width:720px){\n.hero{grid-template-columns:1fr;padding-top:8vh}\n.blank{min-height:12vh}\n.plan:nth-child(1),.plan:nth-child(2),.plan:nth-child(3){margin-left:0;width:100%}\n.topbar{flex-wrap:wrap;gap:.8rem}\n}\n</style><nav class=\"topbar\">\n<a href=\"#intro\">说明</a>\n<a href=\"#use\">使用</a>\n<a href=\"#plans\">档位</a>\n<a href=\"#clients\">客户端</a>\n<a href=\"#faq\">问题</a>\n</nav>\n<main>\n<section class=\"hero\" id=\"intro\">\n<div class=\"hero-copy\">\n<h1>看片云</h1>\n<p class=\"lede\">本页按说明书体例整理看片云的订阅档位、操作顺序与问答。未列入事实清单的身份、性能、节点数量、兼容清单、日志政策与退款条款，此处一律不写。</p>\n<p class=\"note\">阅读顺序建议：先确认档位名称与价目，再按使用说明完成安装与登录。客户端下载地址未经验证时，请勿点击未知链接。</p>\n</div>\n<div class=\"blank\"></div>\n</section>\n<section id=\"use\">\n<h2>使用说明</h2>\n<div class=\"steps\">\n<h3>准备</h3>\n<p>确认设备可安装第三方应用或系统自带浏览器。看片云未提供经核实的官方安装包地址时，请仅使用你已掌握来源的安装方式，本页不附下载链。</p>\n<h3>步骤</h3>\n<ol>\n<li>在已取得的客户端中打开设置页，核对显示名称是否为「看片云」。</li>\n<li>使用你持有的账号登录。若尚未开户，先对照下方档位完成订阅后再返回登录。</li>\n<li>登录成功后，在配置列表中选择一条可用配置并启用。启用结果以客户端自身状态栏为准。</li>\n<li>需要更换档位时，先结束当前会话，再在账户页调整，避免同一时刻混用不同档位的配额说明。</li>\n<li>使用完毕后关闭会话。本说明书不记录连接日志，亦不描述后台行为。</li>\n</ol>\n</div>\n</section>\n<section id=\"plans\">\n<h2>订阅档位</h2>\n<p>下列价目与权益条目按参考档位写入，供对照阅读。阶梯自左向右递进：基础版覆盖单人常规用量，旗舰版提高额度与设备数，团队版面向多人共用。</p>\n<div class=\"plans\">\n<article class=\"plan\">\n<p class=\"name\">基础版</p>\n<p class=\"price\">¥15/月</p>\n<p class=\"annual\">按年付仅需 ¥150/年</p>\n<ul>\n<li>每月流量额度：100GB</li>\n<li>同时在线设备：3 台</li>\n<li>适用于个人日常浏览与点播类用途的基础配置说明</li>\n<li>线路范围以账户页实际列出者为准，本页不扩展描述</li>\n</ul>\n</article>\n<article class=\"plan\">\n<p class=\"name\">旗舰版 <span class=\"mark\">推荐</span></p>\n<p class=\"price\">¥35/月</p>\n<p class=\"annual\">按年付仅需 ¥350/年</p>\n<ul>\n<li>每月流量额度：300GB</li>\n<li>同时在线设备：5 台</li>\n<li>工单通道标注为优先处理，具体响应时限未提供，故不写入小时数</li>\n<li>其余可选项以结算页当时展示为准</li>\n</ul>\n</article>\n<article class=\"plan\">\n<p class=\"name\">团队版</p>\n<p class=\"price\">¥85/月</p>\n<p class=\"annual\">按年付仅需 ¥850/年</p>\n<ul>\n<li>每月流量额度：1000GB</li>\n<li>同时在线设备：20 台</li>\n<li>面向多人共用账户的额度说明</li>\n<li>定制路由与专属经理等条目未附独立事实，仅作档位名称对照，细则以合同或后台为准</li>\n</ul>\n</article>\n</div>\n</section>\n<section id=\"clients\">\n<h2>客户端</h2>\n<div class=\"clients\">\n<p>目前没有经核实的官方下载地址。下列条目仅说明常见平台类别，链接保持为空，请自行从你信任的来源获取安装包。</p>\n<p>桌面端：适用于常见个人电脑操作系统。安装后在设置中填写账号即可。下载：<a href=\"#\">（地址未提供）</a></p>\n<p>移动端：适用于常见手机系统。权限申请以系统弹窗为准，本页不指导绕过系统限制。下载：<a href=\"#\">（地址未提供）</a></p>\n<p>若客户端名称与「看片云」不一致，停止登录并核对接入口。</p>\n</div>\n</section>\n<section id=\"faq\">\n<h2>常见问题</h2>\n<div class=\"faq-group\">\n<h3>账户与档位</h3>\n<article>\n<p class=\"faq-q\">问：三个档位如何选择？</p>\n<p class=\"faq-a\">答：按同时在线设备数与月流量额度对照即可。单人且用量有限选基础版；需要更高额度选旗舰版；多人共用选团队版。本页不评估哪一档「更快」。</p>\n</article>\n<article>\n<p class=\"faq-q\">问：年付与月付如何换算？</p>\n<p class=\"faq-a\">答：基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。是否可中途改档，未提供规则，故不说明。</p>\n</article>\n</div>\n<div class=\"faq-group\">\n<h3>安装与使用</h3>\n<article>\n<p class=\"faq-q\">问：没有下载链接能否使用？</p>\n<p class=\"faq-a\">答：可以，前提是你已通过其他可靠途径持有客户端。本页故意不填写未验证地址，以免指向错误来源。</p>\n</article>\n<article>\n<p class=\"faq-q\">问：启用后没有反应如何处理？</p>\n<p class=\"faq-a\">答：按使用说明第 3 步核对本机状态栏。仍无变化时，结束进程后重新登录。本说明书不提供排障脚本或第三方诊断工具。</p>\n</article>\n</div>\n<div class=\"faq-group\">\n<h3>范围与限制</h3>\n<article>\n<p class=\"faq-q\">问：本页是否等于服务合同？</p>\n<p class=\"faq-a\">答：不是。本页只是静态说明，用于展示档位名称、价目与操作顺序。未写入的条款不得从本页推断。</p>\n</article>\n<article>\n<p class=\"faq-q\">问：能否把看片云理解为某一类网络中转品牌？</p>\n<p class=\"faq-a\">答：不能仅凭名称或外部标签下结论。未提供的服务类型、节点与评测，一律视为未知。</p>\n</article>\n</div>\n</section>\n</main>\n<footer>看片云 · 静态说明页 · 价目如有变动以实际结算界面为准</footer>",
+          "hash": "a9ff76f3c4022a21630813e0534dbc21f99c1fbfdf6ffa293b25fc6795ceb560",
+          "seo": {
+            "title": "看片云",
+            "keywords": "看片云,订阅说明,使用步骤,套餐对照,常见问题",
+            "description": "看片云提供订阅档位、使用步骤与常见问题的书面说明。本页仅陈述已列档位与操作顺序，不附加未经核实的性能或服务承诺。"
+          },
+          "provider": "grok",
+          "model": "grok-4-6",
+          "design": {
+            "no": "8382",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "3 深海蓝配琥珀",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aoguan666.cn",
+    "host": "p-d4096ab8d6.aoguan666.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "c6c23c996d7a801ee23c55fcbd031cec62eb7596022b0a42e3ff5c498cc33288",
+    "sitemap.xml": "37d1611124d40fcc6808513dde947642f3eb12fef0e802b8b51015c2c5a6f137",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "20a199a901a27c62da59cce192cd16d340a82a155cdabd06a4a017eb528f1024",
+    "robots.txt": "867951468848e88eb4640361ed3f2671e1c8a7f0c2fd8704b15664af7273ed9e",
+    "adc976c3c1a159593dfc1d8795152087.txt": "62052634dc53eb59a52b9182f72f7cbbddf69649c0101a71bdb70abc48cf6494"
+  },
+  "revision": "cb28d57160eac87fe2bb7f96788c99af17b5c22df08737856bc7a2d9f60021ef"
+}
